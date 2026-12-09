@@ -1,6 +1,6 @@
 # EQMate Backend
 
-Backend infrastructure for EQMate — Equipment Borrowing and Tracking System.
+Backend infrastructure for EQMate - Equipment Borrowing and Tracking System.
 
 ## Tech Stack
 
