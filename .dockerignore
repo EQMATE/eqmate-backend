@@ -1,0 +1,28 @@
+# Secrets: never copy into the image
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+minio/minio.license
+
+# Not needed to build the binary
+.git
+.github
+.gitignore
+.vscode
+.idea
+*.log
+tmp
+bin
+dist
+docs
+tests
+seeds
+minio
+docker
+compose.yml
+docker-compose.yml
+Dockerfile
+.dockerignore
+README.md
